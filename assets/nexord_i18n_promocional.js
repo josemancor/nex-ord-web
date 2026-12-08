@@ -95,7 +95,7 @@
 
       // Métricas Rápidas Hero
       hero_stat_1_val: '3 Min',
-      hero_stat_1_desc: 'Tiempo de pasación individual por ordenación (Orbit → ORBIT).',
+      hero_stat_1_desc: 'Tiempo de pasación individual por ordenación (Breve → ORBIT).',
       hero_stat_2_val: 'Q81',
       hero_stat_2_desc: 'Figuras Relacionales Sociométricas oficiales computadas en retícula diádica.',
       hero_stat_3_val: '18D',
@@ -115,7 +115,7 @@
       pain_trad_item4: '<strong>Procesos lentos y tediosos:</strong> Cuestionarios densos de 30 minutos que provocan fatiga y respuestas al azar.',
       pain_nex_badge: 'Ecosistema NEXORD / VISORD',
       pain_nex_heading: 'Sociometría Ordinal & Física Grupal',
-      pain_nex_item1: '<strong>Sociometría Orbit en 3 minutos:</strong> Ordenación intuitiva sin agobio, con aleatorización anti-sesgo.',
+      pain_nex_item1: '<strong>Sociometría Breve en 3 minutos:</strong> Ordenación intuitiva sin agobio, con aleatorización anti-sesgo.',
       pain_nex_item2: '<strong>Detección del rechazo sutil:</strong> El algoritmo de hidrostática identifica de inmediato el aislamiento invisible.',
       pain_nex_item3: '<strong>Gemelo Digital 3D/4D:</strong> Visualización viva de cuencas de atracción, camarillas y liderazgo real en movimiento.',
       pain_nex_item4: '<strong>Retorno Ético no punitivo:</strong> Enfoque constructivo que preserva siempre la autoestima y la cohesión.',
@@ -168,7 +168,7 @@
       flow_tag: 'Flujo Operativo Simple',
       flow_title: 'De la recogida al informe en 3 pasos',
       flow_subtitle: 'Diseñado para que cualquier institución pueda desplegarlo sin fricción tecnológica ni desgaste.',
-      flow_s1_title: 'Pasación Orbit (3 min)',
+      flow_s1_title: 'Pasación Breve (3 min)',
       flow_s1_desc: 'Cada participante accede desde su móvil o tablet mediante un enlace tokenizado seguro. Ordena a sus compañeros de forma visual sin fatiga cognitiva ni preguntas invasivas.',
       flow_s2_title: 'Ingestión y Física SMIb',
       flow_s2_desc: 'El motor VISORD calcula al instante la matriz diádica de emisión y recepción, descomponiendo los 255 indicadores de densidad absoluta (BDR) y relativa (SDR).',
@@ -432,7 +432,7 @@
 
       // Hero Quick Stats
       hero_stat_1_val: '3 Min',
-      hero_stat_1_desc: 'Individual completion time via ordinal ranking (Orbit → ORBIT).',
+      hero_stat_1_desc: 'Individual completion time via ordinal ranking (Breve → ORBIT).',
       hero_stat_2_val: 'Q81',
       hero_stat_2_desc: 'Official Sociometric Relational Figures computed in dyadic lattice.',
       hero_stat_3_val: '18D',
@@ -1214,26 +1214,29 @@
       if (ctaTitle && dict.cta_title) ctaTitle.textContent = dict.cta_title;
       const ctaSub = document.querySelector('.cta-banner .cta-subtitle');
       if (ctaSub && dict.cta_subtitle) ctaSub.textContent = dict.cta_subtitle;
-      const ctaBtnDemos = document.querySelector('.cta-banner a[href="#showroom"]');
-      if (ctaBtnDemos && dict.cta_btn_demos) ctaBtnDemos.textContent = dict.cta_btn_demos;
+      const ctaBtnDemos = document.querySelector('.cta-banner a[href="#showroom"], .cta-banner a[href="recursos.html"]');
+      if (ctaBtnDemos) {
+        ctaBtnDemos.textContent = (lang === 'en') ? '🌐 Explore VISORD General Portal ➔' : '🌐 Explorar Portal General VISORD ➔';
+      }
       const ctaBtnCust = document.querySelector('.cta-banner a[href="#custodia"]');
       if (ctaBtnCust && dict.cta_btn_custody) ctaBtnCust.textContent = dict.cta_btn_custody;
     } catch (e) {}
 
     // 13. FOOTER
     try {
-      const fLinks = document.querySelectorAll('.footer-links a');
-      if (fLinks && fLinks.length >= 8) {
-        safeText(fLinks[0], dict.foot_inicio);
-        safeText(fLinks[1], dict.foot_custodia);
-        safeText(fLinks[2], dict.foot_demo);
-        safeText(fLinks[3], dict.foot_cultural);
-        safeText(fLinks[4], dict.foot_acuario);
-        safeText(fLinks[5], dict.foot_dialectico);
-        safeText(fLinks[6], dict.foot_retorno);
-        safeText(fLinks[7], dict.foot_glosario);
-        if (fLinks.length >= 9) safeText(fLinks[8], dict.foot_dial);
-      }
+      const fMap = {
+        '#inicio': dict.foot_inicio,
+        '#custodia': dict.foot_custodia,
+        'recursos.html': (lang === 'en') ? 'VISORD Environments' : 'Entornos VISORD',
+        '#edicion-sin-formulas': (lang === 'en') ? 'Without Formulas (DOI)' : 'Sin Fórmulas (DOI)',
+        'retorno_participante.html': dict.foot_retorno,
+        'glosario.html': dict.foot_glosario,
+        'index.html': dict.foot_dial,
+      };
+      document.querySelectorAll('.footer-links a').forEach(a => {
+        const href = a.getAttribute('href');
+        if (href && fMap[href]) safeText(a, fMap[href]);
+      });
       const fBtnBibtex = document.querySelector('.btn-bibtex-trigger');
       if (fBtnBibtex && dict.foot_cite_btn) fBtnBibtex.innerHTML = '<span class="bibtex-icon">📑</span> ' + dict.foot_cite_btn;
 
