@@ -17,7 +17,7 @@ class VisordApp {
         const applySelectedStudy = (studyKey) => {
             let activePayload = window.VISORD_PAYLOAD;
             let titleText = 'PROYECCIÓN ACTIVA: V_Demo — Simulador Grupal (N < 51)';
-            let subText = 'Código: SIMUL-DEMO-G1-T4-C2-V10-A16-ES-12 &bull; Dinámica Grupal (N &lt; 51) &bull; Matrices SMIb';
+            let subText = 'Código: SIMUL-DEMO-G1-T4-C2-V10-A5-ES-12 &bull; Dinámica Grupal (N &lt; 51) &bull; Matrices SMIb';
 
             if (studyKey === 'LCBA' && window.VISORD_PAYLOAD_BERNARDA_ALBA) {
                 activePayload = window.VISORD_PAYLOAD_BERNARDA_ALBA;
@@ -1105,7 +1105,7 @@ class VisordApp {
             'E': { title: 'E — Evolución', badge: 'Trayectorias E1-En', color: '#a855f7', desc: 'Líneas de trayectoria vectorial y mutación temporal.' },
             'D': { title: 'D — Dendrograma', badge: 'Clustering D1-D6', color: '#a855f7', desc: 'Clustering jerárquico y dendrogramas sociomatriciales.' },
             'V': { title: 'V — Variables', badge: '10 Variables', color: '#f59e0b', desc: 'Proyección global de modalidades de las 10 variables.' },
-            'A': { title: 'A — AAG', badge: '16 Adjetivos', color: '#00FF9D', desc: 'Proyección de los 16 adjetivos dicotomizados AAG.' },
+            'A': { title: 'A — AAG', badge: '15 Adjetivos', color: '#00FF9D', desc: 'Proyección de los 15 adjetivos dicotomizados AAG.' },
             'K': { title: 'K — Clústeres', badge: 'Clústeres por Grupo', color: '#ec4899', desc: 'Proyección global de clústeres de sujetos de cada grupo.' }
         };
 
@@ -1362,7 +1362,7 @@ class VisordApp {
                                     (window.location.protocol === 'https:' && !window.location.hostname.includes('localhost') && !window.location.hostname.includes('127.0.0.1'));
                 
                 if (isPublicWeb) {
-                    alert("🔒 PROTECCIÓN DE SEGURIDAD INSTITUCIONAL:\n\nLa descarga de archivos .JSON crudos y la gestión del archivo histórico están restringidas en la versión Web pública para evitar fugas de información sociométrica sensible.\n\nEsta funcionalidad está reservada a la Plataforma Institucional NEX_ORD de uso local / Intranet protegida.");
+                    alert("🔒 PROTECCIÓN DE SEGURIDAD INSTITUCIONAL:\n\nLa descarga de archivos .JSON crudos y la gestión del archivo histórico están restringidas en la versión Web pública para evitar fugas de información sociométrica sensible.\n\nEsta funcionalidad está reservada a la Plataforma Institucional NEXORD de uso local / Intranet protegida.");
                     return;
                 }
 
@@ -1449,7 +1449,7 @@ class VisordApp {
                 const title = document.getElementById('dock-title');
                 const content = document.getElementById('dock-content');
                 if (dock && title && content) {
-                    title.textContent = '📊 Acción 2: Histogramas Comparativos AAG (16 Adjetivos / 4 Factores)';
+                    title.textContent = '📊 Acción 2: Histogramas Comparativos AAG (15 Adjetivos / 4 Factores)';
                     content.innerHTML = '<canvas id="chart-canvas" style="max-height: 280px; width: 100%;"></canvas>';
                     dock.style.display = 'flex';
 
@@ -1524,7 +1524,7 @@ class VisordApp {
                 const title = document.getElementById('dock-title');
                 const content = document.getElementById('dock-content');
                 if (dock && title && content) {
-                    title.textContent = 'ℹ️ Información del Sistema NEX_ORD (VISORD)';
+                    title.textContent = 'ℹ️ Información del Sistema NEXORD (VISORD)';
                     content.innerHTML = `
                         <div style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; text-align: left; max-width: 700px;">
                             <h3 style="color: #38bdf8;">VISORD (Visualización de Relaciones de Densidad y Preferencia)</h3>

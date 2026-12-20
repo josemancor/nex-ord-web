@@ -27,7 +27,7 @@
 
       tab_deonto: '🛡️ 1. Código Deontológico PI (Regla 21)',
       tab_rgpd: '🔒 2. Privacidad por Diseño & RGPD',
-      tab_legal: '📜 3. Aviso Legal & Licencia CC-BY-4.0',
+      tab_legal: '📜 3. Aviso Legal & Licencia CC-BY-NC-ND-4.0',
 
       // Pestaña 1
       p1_title: 'Canon Deontológico del Investigador Principal (Regla 21)',
@@ -70,9 +70,9 @@
       p3_attr_title: '🏛️ Atribución Académica e Investigador Principal',
       p3_attr_text: '<strong>Investigador Principal (IP):</strong> Dr. José Manuel Cornejo Álvarez.<br><strong>Filiación Institucional:</strong> NEXORD Research Initiative · Investigación independiente.<br><strong>Depósito Científico Oficial:</strong> CERN Zenodo · Edición Oficial Unificada (Manifiesto y Suplemento): <a href="https://doi.org/10.5281/zenodo.23329641" target="_blank" rel="noopener" style="color: var(--neon-green); text-decoration: underline; font-weight:700;">DOI 10.5281/zenodo.23329641</a>.',
       
-      p3_lic_title: 'Régimen de Protección: Doble Vía & Licencia CC-BY-4.0',
+      p3_lic_title: 'Régimen de Protección: Doble Vía & Licencia CC-BY-NC-ND-4.0',
       p3_lic_text: 'El ecosistema NEXORD / VISORD opera bajo un régimen formal articulado en dos esferas estrictamente diferenciadas y complementarias:<br><br>' +
-        '• <strong>ESFERA ABIERTA (CC-BY-4.0):</strong> Manifiesto Científico, canon teórico, métricas formalizadas, dashboards, demos VISORD y documentación. Ciencia abierta verificable y citable por cualquiera bajo licencia Creative Commons Atribución 4.0 Internacional.<br>' +
+        '• <strong>ESFERA ABIERTA (CC-BY-NC-ND-4.0):</strong> Manifiesto Científico, canon teórico, métricas formalizadas, dashboards, demos VISORD y documentación. Ciencia abierta verificable y citable por cualquiera bajo licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional.<br>' +
         '• <strong>ESFERA CUSTODIADA (SIN DISTRIBUCIÓN LIBRE):</strong> Motores Python de cálculo nativo, suite operativa, corpus BSOC con datos y herramientas de credenciales. Acceso exclusivo para equipos de investigación acreditados, con régimen de revocación.<br>' +
         '• <strong>Auditorías («Auditable no significa abierto»):</strong> El código operativo es auditable por comités o terceros acreditados bajo acuerdo de confidencialidad (NDA); los informes de auditoría son públicos, el código no se publica.',
       
@@ -105,7 +105,7 @@
 
       tab_deonto: '🛡️ 1. PI Deontological Code (Rule 21)',
       tab_rgpd: '🔒 2. Privacy by Design & GDPR',
-      tab_legal: '📜 3. Legal Notice & CC-BY-4.0 License',
+      tab_legal: '📜 3. Legal Notice & CC-BY-NC-ND-4.0 License',
 
       // Tab 1
       p1_title: 'Deontological Canon of the Principal Investigator (Rule 21)',
@@ -148,9 +148,9 @@
       p3_attr_title: '🏛️ Academic Attribution & Principal Investigator',
       p3_attr_text: '<strong>Principal Investigator (PI):</strong> Dr. José Manuel Cornejo Álvarez.<br><strong>Institutional Affiliation:</strong> NEXORD Research Initiative · Independent Research.<br><strong>Official Scientific Deposit:</strong> CERN Zenodo · Unified Official Edition (Manifesto & Supplement): <a href="https://doi.org/10.5281/zenodo.23329641" target="_blank" rel="noopener" style="color: var(--neon-green); text-decoration: underline; font-weight:700;">DOI 10.5281/zenodo.23329641</a>.',
       
-      p3_lic_title: 'Double-Track Protection Regime & CC-BY-4.0 License',
+      p3_lic_title: 'Double-Track Protection Regime & CC-BY-NC-ND-4.0 License',
       p3_lic_text: 'The NEXORD / VISORD ecosystem operates under a formal regime structured into two strictly differentiated, complementary spheres:<br><br>' +
-        '• <strong>OPEN SPHERE (CC-BY-4.0):</strong> Scientific Manifesto, theoretical canon, formalized metrics, dashboards, VISORD demos, and public documentation. Open science fully verifiable and citable by anyone under Creative Commons Attribution 4.0 International.<br>' +
+        '• <strong>OPEN SPHERE (CC-BY-NC-ND-4.0):</strong> Scientific Manifesto, theoretical canon, formalized metrics, dashboards, VISORD demos, and public documentation. Open science fully verifiable and citable by anyone under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International.<br>' +
         '• <strong>CUSTODIED SPHERE (NO FREE DISTRIBUTION):</strong> Native Python calculation engines, operational suite, BSOC empirical corpus with field data, and credential management tools. Exclusive access for accredited research teams, subject to revocation.<br>' +
         '• <strong>Audits ("Auditable does not mean open"):</strong> Operational code is auditable by ethics committees or accredited third parties under strict non-disclosure agreement (NDA); audit reports are public, but operational code is not published or openly distributed.',
       

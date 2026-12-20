@@ -1,5 +1,5 @@
 /**
- * NEX_ORD - VISORD IN SITU COMPUTATION ENGINE
+ * NEXORD - VISORD IN SITU COMPUTATION ENGINE
  * Motor socio-termodinámico y analítico in situ (Client-Side Pure JavaScript)
  * 
  * Capacidades:

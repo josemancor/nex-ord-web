@@ -1,4 +1,4 @@
-// Funciones básicas para el Portal NEX_ORD
+// Funciones básicas para el Portal NEXORD
 
 document.addEventListener('DOMContentLoaded', () => {
     // Evitar envío por defecto de los formularios

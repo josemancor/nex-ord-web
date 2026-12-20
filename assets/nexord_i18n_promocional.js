@@ -158,7 +158,7 @@
       sol_s2_b2: 'Integración ágil en fusiones, adquisiciones y reestructuraciones.',
       sol_s2_b3: 'Informes de auditoría pericial para comités de dirección.',
       sol_s3_title: 'Salud & Ámbito Clínico',
-      sol_s3_prob: '<strong>El Desafío:</strong> Resistencias dialécticas, alianzas patológicas y dinámicas tóxicas no declaradas en terapias de grupo y mediación familiar.',
+      sol_s3_prob: '<strong>El Desafío:</strong> Resistencias dialécticas, coaliciones rígidas y dinámicas de fricción no declaradas en terapias de grupo y mediación familiar.',
       sol_s3_sol: '<strong>La Solución NEXORD:</strong> Moviola temporal de micro-interacciones. Mide la evolución sesión a sesión de la alianza terapéutica.',
       sol_s3_b1: 'Auditoría de reciprocidad en adicciones y grupos de apoyo.',
       sol_s3_b2: 'Seguimiento longitudinal de la cohesión interpersonal.',
@@ -169,7 +169,7 @@
       flow_title: 'De la recogida al informe en 3 pasos',
       flow_subtitle: 'Diseñado para que cualquier institución pueda desplegarlo sin fricción tecnológica ni desgaste.',
       flow_s1_title: 'Pasación Breve (3 min)',
-      flow_s1_desc: 'Cada participante accede desde su móvil o tablet mediante un enlace tokenizado seguro. Ordena a sus compañeros de forma visual sin fatiga cognitiva ni preguntas invasivas.',
+      flow_s1_desc: 'Protocolo ORBIT 100 % en positivo desde móvil o tablet: ordenación completa (1º..Nº), expectativa pE, Cuarteto Triádico (aE, aG, oE, oG), variables V10 y batería A5 (15 adjetivos), sin preguntas de rechazo.',
       flow_s2_title: 'Ingestión y Física SMIb',
       flow_s2_desc: 'El motor VISORD calcula al instante la matriz diádica de emisión y recepción, descomponiendo los 255 indicadores de densidad absoluta (BDR) y relativa (SDR).',
       flow_s3_title: 'Gemelo 3D e Informe Forense',
@@ -247,8 +247,8 @@
       guard_title: 'GARANTÍAS EXISTENTES DE BLINDAJE TÉCNICO Y LEGAL',
       guard_b1_title: '🔒 Privacy by Design (Q.GID / T1-T9)',
       guard_b1_desc: 'Anonimización oficial obligatoria (1A..5A, 1B..5B), tokens ciegos de sesión, disociación nominal absoluta y secreto matemático del voto. Imposible reconstruir delaciones individuales.',
-      guard_b2_title: '📜 Licencia Abierta CC-BY-4.0',
-      guard_b2_desc: 'Licencia Creative Commons Atribución 4.0 Internacional: libertad para compartir, adaptar y desplegar con fines docentes y de investigación, preservando la autoría científica original.',
+      guard_b2_title: '📜 Licencia Abierta CC-BY-NC-ND-4.0',
+      guard_b2_desc: 'Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional: libertad para compartir, adaptar y desplegar con fines docentes y de investigación, preservando la autoría científica original.',
       guard_b3_title: '🌐 Depósito CERN Zenodo (Inmutable)',
       guard_b3_desc: 'DOI persistente <code style="color:var(--neon-green);">10.5281/zenodo.23329641</code> (Edición Oficial: Manifiesto Central y Material Suplementario), con archivo de metadatos científicos Highwire Press y Dublin Core.',
       guard_b4_title: '🔍 Código Auditable &amp; Determinista',
@@ -327,7 +327,7 @@
       nav_dial_btn_title: 'Abrir Dial Orbital Epistemológico (9 Sectores)',
       btn_lang_es_title: 'Español',
       btn_lang_en_title: 'English (International)',
-      doi_license_title: 'Creative Commons Atribución 4.0 Internacional',
+      doi_license_title: 'Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional',
       nav_main_aria: 'Navegación Principal',
       video_hero_aria: 'Demostración Oficial de VISORD 3D',
       vnav_band_aria: 'Navegación vertical por secciones',
@@ -506,7 +506,7 @@
       flow_title: 'From data collection to expert report in 3 steps',
       flow_subtitle: 'Designed for frictionless institutional deployment without technical overhead.',
       flow_s1_title: 'Brief Assessment (3 min)',
-      flow_s1_desc: 'Each participant accesses via secure tokenized link on mobile or tablet. Rank peers visually without cognitive fatigue or intrusive questions.',
+      flow_s1_desc: '100% positive ORBIT protocol on mobile or tablet: full ranking (1st..Nth), pE expectation, Triadic Quartet (aE, aG, oE, oG), V10 variables and A5 adjectives (15 items), with zero rejection questions.',
       flow_s2_title: 'Ingestion & SMIb Physics',
       flow_s2_desc: 'The VISORD engine instantaneously computes emission and reception dyadic matrices, decomposing relational densities across BDR and SDR.',
       flow_s3_title: '3D Digital Twin & Forensic Report',
@@ -584,8 +584,8 @@
       guard_title: 'EXISTING TECHNICAL & LEGAL SAFEGUARDS',
       guard_b1_title: '🔒 Privacy by Design (Q.GID / T1-T9)',
       guard_b1_desc: 'Mandatory official anonymization (1A..5A, 1B..5B), blind session tokens, absolute nominal dissociation, and mathematical secrecy of choices. Individual cross-identification is impossible.',
-      guard_b2_title: '📜 Open License CC-BY-4.0',
-      guard_b2_desc: 'Creative Commons Attribution 4.0 International License: freedom to share, adapt, and deploy for educational and research purposes while preserving original scientific authorship.',
+      guard_b2_title: '📜 Open License CC-BY-NC-ND-4.0',
+      guard_b2_desc: 'Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License: freedom to share, adapt, and deploy for educational and research purposes while preserving original scientific authorship.',
       guard_b3_title: '🌐 CERN Zenodo Repository (Immutable)',
       guard_b3_desc: 'Persistent DOI <code style="color:var(--neon-green);">10.5281/zenodo.23329641</code> (Official Edition: Central Manifesto and Supplementary Material), with Highwire Press and Dublin Core scientific metadata archiving.',
       guard_b4_title: '🔍 Auditable &amp; Deterministic Code',
@@ -664,7 +664,7 @@
       nav_dial_btn_title: 'Open Epistemological Orbital Dial (9 Sectors)',
       btn_lang_es_title: 'Spanish',
       btn_lang_en_title: 'English (International)',
-      doi_license_title: 'Creative Commons Attribution 4.0 International',
+      doi_license_title: 'Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International',
       nav_main_aria: 'Main Navigation',
       video_hero_aria: 'Official VISORD 3D Demonstration',
       vnav_band_aria: 'Vertical section navigation',
@@ -1257,8 +1257,8 @@
       const zenLicense = document.querySelector('.zenodo-permanent-doi-section p');
       if (zenLicense) {
         zenLicense.textContent = (lang === 'en')
-          ? 'NEXORD / VISORD Engine • Open License Creative Commons Attribution 4.0 International (CC-BY-4.0)'
-          : 'NEXORD / VISORD Engine • Licencia Abierta Creative Commons Atribución 4.0 Internacional (CC-BY-4.0)';
+          ? 'NEXORD / VISORD Engine • Open License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC-BY-NC-ND-4.0)'
+          : 'NEXORD / VISORD Engine • Licencia Abierta Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC-BY-NC-ND-4.0)';
       }
 
       // Vertical Nav Band Tooltips

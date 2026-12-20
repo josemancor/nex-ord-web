@@ -26,7 +26,7 @@
         "clara": {
             key: "clara",
             title: "Grupo Terapéutico de Clara (Simulación Didáctica)",
-            clave_general: "CULTURAL-AA-G1-T4-C2-V07-A16-ES-9",
+            clave_general: "CULTURAL-AA-G1-T4-C2-V07-A5-ES-9",
             fecha_homologacion: "09 de Septiembre de 2026",
             n_sujetos: 9,
             dim_grassmann: "Gr(4, 9)",
@@ -234,7 +234,7 @@
         "hombres12": {
             key: "hombres12",
             title: "12 Hombres sin Piedad (12 Angry Men)",
-            clave_general: "CULTURAL-AA-G1-T5-C2-V10-A16-ES-12",
+            clave_general: "CULTURAL-AA-G1-T5-C2-V10-A5-ES-12",
             fecha_homologacion: "09 de Septiembre de 2026",
             n_sujetos: 12,
             dim_grassmann: "Gr(6, 12)",
@@ -307,7 +307,7 @@
         "lorca": {
             key: "lorca",
             title: "La Casa de Bernarda Alba (Federico García Lorca)",
-            clave_general: "CULTURAL-AA-G1-T3-C2-V10-A16-ES-8",
+            clave_general: "CULTURAL-AA-G1-T3-C2-V10-A5-ES-8",
             fecha_homologacion: "09 de Septiembre de 2026",
             n_sujetos: 8,
             dim_grassmann: "Gr(4, 8)",
@@ -368,7 +368,7 @@
         "moscas": {
             key: "moscas",
             title: "El Señor de las Moscas (William Golding)",
-            clave_general: "CULTURAL-AA-G1-T4-C2-V10-A16-ES-8",
+            clave_general: "CULTURAL-AA-G1-T4-C2-V10-A5-ES-8",
             fecha_homologacion: "09 de Septiembre de 2026",
             n_sujetos: 8,
             dim_grassmann: "Gr(4, 8)",
@@ -430,7 +430,7 @@
         "la_ola": {
             key: "la_ola",
             title: "La Ola (Dennis Gansel)",
-            clave_general: "CULTURAL-AA-G1-T3-C2-V10-A16-ES-7",
+            clave_general: "CULTURAL-AA-G1-T3-C2-V10-A5-ES-7",
             fecha_homologacion: "09 de Septiembre de 2026",
             n_sujetos: 7,
             dim_grassmann: "Gr(3, 7)",
